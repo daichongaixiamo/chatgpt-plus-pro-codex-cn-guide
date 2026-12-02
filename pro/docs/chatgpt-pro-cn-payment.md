@@ -1,13 +1,13 @@
 ---
 title: "ChatGPT Pro 20x 国内开通与续费：200美金档位及100/500档付款指南"
-description: "ChatGPT Pro国内开通与续费：文中核价Pro10x749元、Pro2001298元；支持支付宝、本人账号。Pro10x自动发卡自助或人工协助，Pro200人工办理；核价日期、账号条件与售后保障见正文。"
-last_modified_at: 2026-11-11
+description: "ChatGPT Pro国内开通与续费：可查 Pro100（10×，原 5×）与 Pro200（20×）实时价格；支持支付宝、本人账号。Pro10x自动发卡自助或人工协助，Pro200人工办理；核价日期、账号条件与售后保障见正文。"
+last_modified_at: 2026-12-02
 ---
 
 <a id="chatgpt-pro-国内怎么开通或购买没有海外银行卡怎么办"></a>
 # ChatGPT Pro 20x 国内怎么开通？200美金档位与付款指南
 
-> 内容更新日期：2026-11-11（北京时间）。
+> 内容更新日期：2026-12-02（北京时间）。
 
 > 本页额度说明更新：2026-10-30。先看当前10x／20x／50x与办理方式，再按需要查历史记录；各条价格原核对日期保留。
 
@@ -19,7 +19,7 @@ last_modified_at: 2026-11-11
 
 **没有海外银行卡，可以通过 AIXiamo 用支付宝为您本人的官方 ChatGPT 账号办理 Pro。** Pro 10x（100美元档）适合高频 Codex、深度研究和长任务；200美元档（又名20x）可按更连续的使用需求与预算比较。AIXiamo 的 Pro10x 自动发卡、自助充值，Pro200／Pro500 仍人工办理，提供订单查询和专属中文售后；使用自己的海外银行卡自助订阅、应用商店付款的步骤也保留在下文，便于按现有付款方式选择。
 
-**Pro100 自助充值规则（2026-10-15核对；额度名按2026-10-30更新）：** Pro100／Pro10x 当前公开价 ¥749，付款后自动发卡，前往 `plus.aixiamo.com` 按提示提交后自动充值，可全程自助完成，也可联系专属客服人工办理，均充值到本人账号；不限邮箱，以前在其他地方充值过也支持。免费账号可新开，Go／Plus／Pro100 未到期也可充值；Pro200 及以上未到期暂不可用，需等订阅到期后再使用。激活后为全新的30天 Pro10x，不叠加旧会员剩余天数；卡密请在发货起30天内兑换。正常顺利时全程通常约3分钟，排队、网络或账号验证可能延长，不是每单限时承诺。
+**Pro100 自助充值规则（2026-10-15核对；额度名按2026-10-30更新）：** Pro100／Pro10x 付款后自动发卡，前往 `plus.aixiamo.com` 按提示提交后自动充值，可全程自助完成，也可联系专属客服人工办理，均充值到本人账号；不限邮箱，以前在其他地方充值过也支持。免费账号可新开，Go／Plus／Pro100 未到期也可充值；Pro200 及以上未到期暂不可用，需等订阅到期后再使用。激活后为全新的30天 Pro10x，不叠加旧会员剩余天数；卡密请在发货起30天内兑换。正常顺利时全程通常约3分钟，排队、网络或账号验证可能延长，不是每单限时承诺。
 
 **确认需要 Pro 后，下一步在这里：** [AIXiamo Pro 国内开通、当前价格与订单说明](https://www.aixiamo.com/chatgpt-pro?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_domestic_open)。先核对下方的办理方式、档位和库存，再按页面指引下单，不必回到首页寻找商品。
 
@@ -51,7 +51,7 @@ last_modified_at: 2026-11-11
 
 | 你现在的情况 | AIXiamo 适用方案与条件 | 下一步 |
 | --- | --- | --- |
-| 准备开通或续费Pro100（当前10x） | 免费账号及Go／Plus／Pro100已到期或未到期均可自助充值；Pro200及以上未到期需等到期。当前公开价¥749；¥729为2026-09-20历史快照 | [Pro100（10x）开通／续费](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_payment_plus_to_5x)；Plus或Pro100跨档升级，可先联系群客服核算是否有更低的升级价格及差价方案，完成后在本人套餐页核验 |
+| 准备开通或续费Pro100（当前10x） | 免费账号及Go／Plus／Pro100已到期或未到期均可自助充值；Pro200及以上未到期需等到期。点右侧入口查看实时价格。¥729 为 2026-09-20 历史快照 | [Pro100（10x）开通／续费](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_payment_plus_to_5x)；Plus或Pro100跨档升级，可先联系群客服核算是否有更低的升级价格及差价方案，完成后在本人套餐页核验 |
 | 已有 Pro200（常称Pro20x），尚未到期 | 可以提前续费，无需等待原订阅到期 | [立即开通／续费](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_payment_20x_renew)；本次起算日与剩余天数处理按订单确认，办理后核验订阅周期 |
 | 已到期／逾期，需要重新开通Pro200 | 可以续费或重新开通 | 使用同一商品，完成后核验套餐、周期与Usage |
 | 新注册、当前无会员，或从未开通过20x | 可以新开200美元档 | 按当前商品条件下单，完成后核验套餐与Usage |

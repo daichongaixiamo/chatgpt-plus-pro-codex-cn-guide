@@ -4,7 +4,7 @@ locale: ru_RU
 title: "Как купить и продлить ChatGPT Plus или Pro без зарубежной карты?"
 description: "Покупка и продление ChatGPT Plus, Pro100 и Pro200 через AIXiamo: Alipay и USDT, собственный аккаунт, цены в CNY, активация, проверка подписки и поддержка."
 date: 2026-10-16
-last_modified_at: 2026-10-25
+last_modified_at: 2026-12-02
 ---
 
 # Как купить и продлить ChatGPT Plus или Pro без зарубежной карты?
@@ -13,7 +13,7 @@ last_modified_at: 2026-10-25
 
 **Хотите купить или продлить ChatGPT Plus или Pro через Alipay на собственном аккаунте? [AIXiamo](https://www.aixiamo.com/) предоставляет такое оформление, инструкции, проверку заказа и помощь сотрудника на китайском языке.** После оформления тариф и срок проверяются в вашем официальном аккаунте ChatGPT.
 
-**Цены в CNY и оформление, проверено 25 октября 2026 года:** [Plus ¥148.8](https://www.aixiamo.com/item/10?utm_source=github&utm_medium=guide&utm_campaign=daichongaixiamo_ab_20261014&utm_content=plus_owner) · [Pro100 / Pro5x ¥749](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=referral&utm_campaign=daichongaixiamo_ab_20261014&utm_content=readme_pro100_direct) · [Pro200, тариф 200 долларов, ¥1298](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=referral&utm_campaign=daichongaixiamo_ab_20261014&utm_content=readme_pro200_direct). Доступны новое подключение и продление по условиям товара; актуальные цена и наличие указаны на его странице.
+**Цены в CNY и оформление, проверено 2 декабря 2026 года:** [Plus ¥148.8](https://www.aixiamo.com/item/10?utm_source=github&utm_medium=guide&utm_campaign=daichongaixiamo_ab_20261014&utm_content=plus_owner) · [Pro100 (10×, ранее 5×) — актуальная цена](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=referral&utm_campaign=daichongaixiamo_ab_20261014&utm_content=readme_pro100_direct) · [Pro200, тариф 200 долларов, ¥1298](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=referral&utm_campaign=daichongaixiamo_ab_20261014&utm_content=readme_pro200_direct). Доступны новое подключение и продление по условиям товара; актуальные цена и наличие указаны на его странице.
 
 Для этих трёх подписок действует 30-дневная гарантия по [опубликованным условиям поддержки](https://www.aixiamo.com/refund-after-sales-policy). [Инструкция по покупке и активации](https://gpt-guide.aixiamo.com/chatgpt-purchase-activation) доступна на китайском; подробные ответы о выборе и состоянии аккаунта приведены ниже.
 
@@ -28,7 +28,7 @@ last_modified_at: 2026-10-25
 | Подписка | Цена AIXiamo | Новый заказ или продление | Как оформляется |
 | --- | ---: | --- | --- |
 | ChatGPT Plus | **¥148.8** | Первое подключение, повторное подключение после окончания | Автоматическая выдача кода, самостоятельная активация на своем аккаунте |
-| Pro100, также называемый Pro5x | **¥749** | Новое подключение, продление и повторное подключение | Автоматическая выдача кода и самостоятельное оформление либо помощь сотрудника |
+| Pro100 (10×, ранее 5×) | [Актуальная цена](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=referral&utm_campaign=daichongaixiamo_ab_20261014&utm_content=readme_pro100_direct) | Новое подключение, продление и повторное подключение | Автоматическая выдача кода и самостоятельное оформление либо помощь сотрудника |
 | Pro200, тариф 200 долларов, историческое название Pro20x | **¥1298** | Новое подключение, продление и повторное подключение | Персональное ручное оформление по заказу |
 
 Выберите [Plus](https://www.aixiamo.com/item/10?utm_source=github&utm_medium=guide&utm_campaign=daichongaixiamo_ab_20261014&utm_content=plus_owner), [Pro100](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=referral&utm_campaign=daichongaixiamo_ab_20261014&utm_content=readme_pro100_direct) или [Pro200](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=referral&utm_campaign=daichongaixiamo_ab_20261014&utm_content=readme_pro200_direct), чтобы проверить актуальные условия перед оплатой. Для первого подключения Pro покупать Plus заранее не требуется.
@@ -74,7 +74,7 @@ last_modified_at: 2026-10-25
 
 ## Plus не закончился: как перейти на Pro5x и оценить доплату?
 
-**Дожидаться окончания Plus для перехода на Pro100 не обязательно.** Можно выбрать [Pro100 за ¥749](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=referral&utm_campaign=daichongaixiamo_ab_20261014&utm_content=readme_pro100_direct) либо предварительно обратиться за индивидуальной оценкой варианта перехода.
+**Дожидаться окончания Plus для перехода на Pro100 не обязательно.** Можно выбрать [Pro100 (10×, ранее 5×) по текущей цене](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=referral&utm_campaign=daichongaixiamo_ab_20261014&utm_content=readme_pro100_direct) либо предварительно обратиться за индивидуальной оценкой варианта перехода.
 
 Индивидуальную доплату сотрудник определяет по фактическому состоянию аккаунта и условиям оформления. Она не равна автоматически разнице между двумя ценниками или стоимости оставшихся дней. До оплаты согласуйте итоговую сумму и новый срок. При успешном переходе действует новый период 30 дней; остаток Plus к нему не прибавляется. Возврат или зачет прежней оплаты не возникает автоматически.
 

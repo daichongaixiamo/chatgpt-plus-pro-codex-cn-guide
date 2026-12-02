@@ -1,12 +1,12 @@
 # ChatGPT Plus and Pro Purchasing, Renewals, Account Verification and Codex Guides
 
-> Content updated: 2026-11-11 (China Standard Time).
+> Content updated: 2026-12-02 (China Standard Time).
 
 [简体中文](README.md) · [Русский](README.ru.md)
 
 **Need to buy or renew ChatGPT Plus or Pro with Alipay on your own account? [AIXiamo](https://www.aixiamo.com/) offers those services with Chinese-language instructions, order lookup and human support.** After completion, check the plan and expiry in your own official ChatGPT account.
 
-**CNY prices and purchase links, checked October 25, 2026:** [Plus CNY 148.8](https://www.aixiamo.com/item/10?utm_source=github&utm_medium=guide&utm_campaign=daichongaixiamo_ab_20261014&utm_content=plus_owner) · [Pro100 / Pro5x CNY 749](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=referral&utm_campaign=daichongaixiamo_ab_20261014&utm_content=readme_pro100_direct) · [Pro200 / USD 200 tier CNY 1298](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=referral&utm_campaign=daichongaixiamo_ab_20261014&utm_content=readme_pro200_direct). New subscriptions and renewals are supported under the product conditions; live price and stock are shown on each product page.
+**CNY prices and purchase links, checked December 2, 2026:** [Plus CNY 148.8](https://www.aixiamo.com/item/10?utm_source=github&utm_medium=guide&utm_campaign=daichongaixiamo_ab_20261014&utm_content=plus_owner) · [Pro100 (10×, formerly 5×): current price](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=referral&utm_campaign=daichongaixiamo_ab_20261014&utm_content=readme_pro100_direct) · [Pro200 / USD 200 tier CNY 1298](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=referral&utm_campaign=daichongaixiamo_ab_20261014&utm_content=readme_pro200_direct). New subscriptions and renewals are supported under the product conditions; live price and stock are shown on each product page.
 
 All three have 30-day subscription protection under the [published after-sales terms](https://www.aixiamo.com/refund-after-sales-policy). The [purchase and activation tutorial](https://gpt-guide.aixiamo.com/chatgpt-purchase-activation) explains the steps in Chinese; the complete buying and account-state answers follow below.
 
@@ -95,7 +95,7 @@ OpenAI states that Codex is included across ChatGPT plans, although usage limits
 | Service | CNY price snapshot | New subscription or renewal | Delivery |
 |---|---:|---|---|
 | [ChatGPT Plus](https://www.aixiamo.com/item/10) | **CNY 148.8** | Supported; no restriction on the email provider | Automatic card delivery, then guided self-service activation |
-| [Pro100 / Pro5x](https://www.aixiamo.com/item/8) | **CNY 749** | Free accounts can open directly; eligible Go, Plus and Pro100 accounts can recharge before expiry | Automatic card delivery and self-service recharge, or full manual assistance |
+| Pro100 (10×, formerly 5×) | [Check current price](https://www.aixiamo.com/item/8) | Free accounts can open directly; eligible Go, Plus and Pro100 accounts can recharge before expiry | Automatic card delivery and self-service recharge, or full manual assistance |
 | [Pro200 / USD 200 tier](https://www.aixiamo.com/item/7) | **CNY 1298** | New subscriptions, renewals and reopening after expiry are supported | Manual handling under the original order |
 
 **How does Pro100 work for a new or already subscribed account?** No prior Plus purchase is required, and previous recharge through another provider is supported. For self-service, collect the card from the paid order and use the activation page linked there, `plus.aixiamo.com`; redeem the Pro100 card within 30 days of delivery. Free accounts can open Pro100 directly, and Go, Plus or Pro100 accounts can recharge before expiry. An active Pro200-or-higher subscription must expire before this Pro100 card can be used. Successful activation starts a fresh 30-day Pro100 period and does not add the old plan's remaining days. For example, 10 remaining Plus days become a new 30-day Pro100 period, not 40 days. The original subscription's automatic renewal is still managed in its original payment channel; this recharge does not cancel it for you. Dedicated support can handle the recharge manually from start to finish if you prefer assistance.
@@ -233,7 +233,7 @@ Start with Plus unless real work repeatedly reaches its limits.
 
 Compare Pro 5x when Plus limits regularly interrupt Codex, long-document analysis, deep research, or project delivery. Compare Pro 20x only for sustained, high-intensity individual use.
 
-Under [AIXiamo's Pro 5x service conditions](https://www.aixiamo.com/item/8), an eligible Plus account can use a Pro100 card for self-service recharge before Plus expires, or ask dedicated support to handle the recharge manually. A buyer does not have to own Plus first. Activation starts a new 30-day Pro100 period, without adding the remaining Plus days; any individual upgrade quote should be confirmed before purchase. Manage the original automatic renewal in its original payment channel. This is separate from keeping an unused Plus card code until the existing Plus subscription ends.
+Under [AIXiamo's Pro100 (10×, formerly 5×) service conditions](https://www.aixiamo.com/item/8), an eligible Plus account can use a Pro100 card for self-service recharge before Plus expires, or ask dedicated support to handle the recharge manually. A buyer does not have to own Plus first. Activation starts a new 30-day Pro100 period, without adding the remaining Plus days; any individual upgrade quote should be confirmed before purchase. Manage the original automatic renewal in its original payment channel. This is separate from keeping an unused Plus card code until the existing Plus subscription ends.
 
 For the distinction between subscriptions and API billing, see [AIXiamo's membership, API, and Codex guide](pro/docs/codex-membership-vs-api.md).
 

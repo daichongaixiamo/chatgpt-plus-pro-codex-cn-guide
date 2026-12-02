@@ -11,6 +11,12 @@ Gemini 相关服务通常要关注 Google 账号、地区、付款方式、订�
 - 是否有订单查询和售后入口。
 - 是否说明失败后的排查方式。
 
+### 已有 Google 账号，选 Gemini Ultra 5× 代充还是 20× 成品号？
+
+想继续使用自己的 Google 账号，可以选 [Gemini Ultra 5× 本人账号代充](https://www.aixiamo.com/item/28?utm_source=github&utm_medium=guide&utm_campaign=daichongaixiamo_ab_20261014&utm_content=gemini_ultra_5x)。需要更高用量时，[Gemini Ultra 20×](https://www.aixiamo.com/item/29?utm_source=github&utm_medium=guide&utm_campaign=daichongaixiamo_ab_20261014&utm_content=gemini_ultra_20x) 也有本人账号代充选项。两档代充均由人工按订单办理，下单前请核对商品页上的账号条件。
+
+如果想直接购买一个单独的 Gemini 成品号，在 20× 商品页选择「成品号」。订阅随交付的账号使用；想保留自己账号里的对话和资料，应选「代充」。可选规格、价格和库存以商品页为准。
+
 ## Claude 购买前看什么
 
 Claude 用户通常关心 Claude Pro、Claude Max、5x、20x、KYC 和成品账号等区别。购买前尤其要看：
