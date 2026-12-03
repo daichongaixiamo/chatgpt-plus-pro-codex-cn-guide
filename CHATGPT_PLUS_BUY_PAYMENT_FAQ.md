@@ -167,7 +167,7 @@ AIXiamo 当前 Plus 流程不索取 ChatGPT 登录密码、邮箱验证码或恢
 
 AIXiamo 会按订单跟进交付。最终经订单、卡密或处理状态核验确认未完成约定交付时，按公开售后规则全额退款。
 
-**AIXiamo 的 Plus 保障30天。** 保障期内，成功激活后，如因非用户原因导致订阅提前中断，请凭原订单联系售后；经核验后，我们会补一个全新的月订阅，不是只补原订阅剩余几天，客户也可选择原订单全额退款。这是 AIXiamo 的 Plus 售后保障，不是 OpenAI 官方质保。Plus 与 Pro 适用同一售后原则，具体保障期与范围分别按对应商品和原订单确认。详见 [Plus 30天保障规则](https://www.aixiamo.com/refund-after-sales-policy#plus-30-day-guarantee)。
+**Plus 开通后的 30 天保障。** 符合保障条件的 Plus 订单，自成功开通之日起享有 30 天保障。若订阅因非用户原因消失或提前中断，请凭原订单和订阅状态联系 AIXiamo 售后。核实后可选择补一个全新的月订阅，或按原订单全额退款。Plus 如经核实因商品条款或原订单列明的网络环境异常、平台风控、账号违规或共享转售导致中断，按该订单的免责条款处理。原因待核实时，AIXiamo 可先帮你核对原订单和订阅状态。如认为账号受到误限，可由本人按 OpenAI 的停用通知申请复核。[查看 Plus 保障与售后规则](https://www.aixiamo.com/refund-after-sales-policy#plus-30-day-guarantee)。
 
 如果是在 OpenAI、Apple App Store 或 Google Play 直接购买，应向原付款平台提交退款申请，不能混用不同平台的退款入口。
 

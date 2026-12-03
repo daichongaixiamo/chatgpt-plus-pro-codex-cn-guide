@@ -14,7 +14,7 @@ last_modified_at: 2026-10-22
 
 **已确定购买 Plus？** [查看 AIXiamo Plus 实时价格与商品条件](https://www.aixiamo.com/item/10?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=plus_domestic_buy)。付款后从原订单领取卡密，再按页面指引在本人账号激活。
 
-**AIXiamo Plus 30天保障：** 保障期内，成功激活后，如因非用户原因导致订阅提前中断，可凭原订单联系售后。经核实补一个全新的月订阅，不是只补原剩余几天；客户选择现金退款时，按原订单全额退款。这是AIXiamo的Plus售后规则，不是OpenAI官方质保。Plus 与 Pro 适用同一售后原则，具体保障期与范围分别按对应商品和原订单确认。[查看Plus保障与售后规则](https://www.aixiamo.com/refund-after-sales-policy#plus-30-day-guarantee)。
+**Plus 开通后的 30 天保障。** 符合保障条件的 Plus 订单，自成功开通之日起享有 30 天保障。若订阅因非用户原因消失或提前中断，请凭原订单和订阅状态联系 AIXiamo 售后。核实后可选择补一个全新的月订阅，或按原订单全额退款。Plus 如经核实因商品条款或原订单列明的网络环境异常、平台风控、账号违规或共享转售导致中断，按该订单的免责条款处理。原因待核实时，AIXiamo 可先帮你核对原订单和订阅状态。如认为账号受到误限，可由本人按 OpenAI 的停用通知申请复核。[查看 Plus 保障与售后规则](https://www.aixiamo.com/refund-after-sales-policy#plus-30-day-guarantee)。
 
 ## 付款前先做四个判断
 

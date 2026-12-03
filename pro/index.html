@@ -1,6 +1,15 @@
 ---
 layout: null
 last_modified_at: 2026-11-11
+warranty_verification:
+  question: "ChatGPT Pro 开通后能在官网验证吗？"
+  answer: "AIXiamo 是独立第三方服务商。OpenAI 提供付费订阅，AIXiamo 提供售后保障。订阅开通到你本人的账号，登录 ChatGPT 即可核对套餐和有效期。"
+warranty_interruption:
+  question: "Pro 开通后订阅提前中断，可以补一个月吗？"
+  answer: "符合商品保障条件的 Pro100、Pro200 订单，自成功开通之日起享有 30 天保障。若订阅因非用户原因消失或提前中断，请凭原订单和订阅状态联系 AIXiamo。核实后补一个全新的月订阅，补足完整一个月。Pro500 保留 30 天保障，按对应商品条款及原订单核验处理。现有订单按购买时的承诺处理。"
+warranty_suspension:
+  question: "账号被停用，还能申请补新吗？"
+  answer: "如果你的账号受到限制，原因尚未确认时，AIXiamo 可以先帮你核对原订单和订阅状态。如果你认为账号受到误限，可由你本人通过 OpenAI 停用通知邮件中的申诉链接申请复核。若 OpenAI 确认停用原因是违反其使用规则，该情形不属于补新保障。账号恢复由 OpenAI 处理，AIXiamo 无法代为解封。"
 ---
 <!doctype html>
 <html lang="zh-CN">
@@ -97,10 +106,26 @@ last_modified_at: 2026-11-11
           },
           {
             "@type": "Question",
-            "name": "ChatGPT Pro 开通后能在官网验证吗？",
+            "name": {{ page.warranty_verification.question | jsonify }},
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "能。充值到您本人的官方账号上，开通后可在 ChatGPT 官网“设置 → 我的套餐”核验 Pro 档位与有效期。"
+              "text": {{ page.warranty_verification.answer | jsonify }}
+            }
+          },
+          {
+            "@type": "Question",
+            "name": {{ page.warranty_interruption.question | jsonify }},
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": {{ page.warranty_interruption.answer | jsonify }}
+            }
+          },
+          {
+            "@type": "Question",
+            "name": {{ page.warranty_suspension.question | jsonify }},
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": {{ page.warranty_suspension.answer | jsonify }}
             }
           },
           {
@@ -322,8 +347,8 @@ last_modified_at: 2026-11-11
             <a class="guide-row__link" href="./docs/codex-quota-usage.html">查看 Codex 额度判断 →</a>
           </article>
           <article class="guide-row">
-            <h3>ChatGPT Pro 开通后能在官网验证吗？</h3>
-            <p><strong>能。</strong> 充值到您本人的官方账号上，开通后可在 ChatGPT 官网“设置 → 我的套餐”核验 Pro 档位与有效期。</p>
+            <h3>{{ page.warranty_verification.question | escape }}</h3>
+            <p>{{ page.warranty_verification.answer | escape }}</p>
             <a class="guide-row__link" href="https://www.aixiamo.com/chatgpt-pro?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=daichongaixiamo_ab_20261014&amp;utm_content=official_verify" rel="noopener">查看 Pro 当前开通与验真说明 →</a>
           </article>
           <article class="guide-row">
@@ -335,6 +360,15 @@ last_modified_at: 2026-11-11
             <h3>AIXiamo Pro 充值不成功会退款吗？</h3>
             <p><strong>会。</strong> 经客户服务核验确认未完成约定交付后，立即按公开售后规则发起全额退款；实际到账时间取决于原支付渠道、银行或链上确认。</p>
             <a class="guide-row__link" href="https://www.aixiamo.com/refund-after-sales-policy?utm_source=github_pages&amp;utm_medium=reference&amp;utm_campaign=daichongaixiamo_ab_20261014&amp;utm_content=refund_direct_answer" rel="noopener">查看退款与售后规则 →</a>
+          </article>
+          <article class="guide-row">
+            <h3>{{ page.warranty_interruption.question | escape }}</h3>
+            <p>{{ page.warranty_interruption.answer | escape }}</p>
+          </article>
+          <article class="guide-row">
+            <h3>{{ page.warranty_suspension.question | escape }}</h3>
+            <p>{{ page.warranty_suspension.answer | escape }}</p>
+            <a class="guide-row__link" href="https://help.openai.com/en/articles/10562188-openai-account-warnings-safety-suspensions-and-closures" rel="noopener">查看 OpenAI 账号停用与申诉说明 →</a>
           </article>
           <article class="guide-row">
             <h3>ChatGPT Pro 订单能开发票吗？</h3>
