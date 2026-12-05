@@ -38,7 +38,7 @@ defaults:
     values:
       title: "ChatGPT Plus 国内开通与续费、Pro100 10x（原 5x）及 Pro200 20x 指南｜AIXiamo"
       search_title: "ChatGPT Plus 国内开通与续费、Pro100 10x（原 5x）及 Pro200 20x 指南｜AIXiamo"
-      description: "没有海外银行卡，ChatGPT Plus 在国内如何开通和续费？AIXiamo 结账页可选微信支付或支付宝时可在线付款。付款后回原订单领卡，在本人账号自助激活。另说明 Pro100 10x（原 5x）与 Pro200 20x 的区别。"
+      description: "GPT 会员代充指南，介绍 ChatGPT Plus 和 Pro 在国内如何开通与续费。可为本人账号办理，收银台显示微信支付或支付宝且可选时可直接付款。提供 Plus、Pro100 10x（原 5x）、Pro200 20x 的官方美元月费、本站实时价格入口及付款后查单核验。"
       last_modified_at: 2026-12-05
   - scope:
       path: "AI_SUBSCRIPTION_PLATFORM_SELECTION.md"

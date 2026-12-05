@@ -1,13 +1,13 @@
 ---
 title: "ChatGPT Pro 20x 国内开通与续费：200美金档位及100/500档付款指南"
-description: "ChatGPT Pro国内开通与续费：可查 Pro100（10×，原 5×）与 Pro200（20×）实时价格；支持支付宝、本人账号。Pro10x自动发卡自助或人工协助，Pro200人工办理；核价日期、账号条件与售后保障见正文。"
-last_modified_at: 2026-12-02
+description: "ChatGPT Pro国内开通与续费：可查 Pro100（10×，原 5×）与 Pro200（20×）实时价格；支持支付宝、本人账号。付款后按原订单跟进。核价、账号条件与售后保障见正文。"
+last_modified_at: 2026-12-05
 ---
 
 <a id="chatgpt-pro-国内怎么开通或购买没有海外银行卡怎么办"></a>
 # ChatGPT Pro 20x 国内怎么开通？200美金档位与付款指南
 
-> 内容更新日期：2026-12-02（北京时间）。
+> 内容更新日期：2026-12-05（北京时间）。
 
 > 本页额度说明更新：2026-10-30。先看当前10x／20x／50x与办理方式，再按需要查历史记录；各条价格原核对日期保留。
 
@@ -15,11 +15,15 @@ last_modified_at: 2026-12-02
 
 **Pro 200 美金档位（ChatGPT Pro 20x）指官方200美元/月订阅，AIXiamo对应人民币办理价为¥1298，两者不是同一种币种报价。** 同页还比较Pro100 10x（原5x，100美金档位）与Pro500 50x，先按实际用量选档，再按本人账号条件办理。
 
+**通过 AIXiamo 为未到期的 Pro200 20x 同档续费，剩余天数可以叠加。** 办理完成后，在本人 ChatGPT 账号里核对新的有效期。
+
 **2026-10-30 额度更新：Pro100 为 10x、Pro200 为 20x、Pro500 为 50x，比较范围是相对 Plus 的 Work 与 Codex 使用额度。** 官方已提高100／500档额度，并将200档此前较低额度提高到原较高额度；现有订阅自动生效，无需等续费。Plus 本次不变；100／500档在 Chat 中的 GPT-6 Pro 周消息限额不在本次翻倍范围。实际任务数随模型、任务和速度设置变化，API 仍独立计费。依据：[OpenAI 套餐更新](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers)、[官方公告](https://x.com/thsottiaux/status/2115850175868727621)及[Pro500 50x确认](https://x.com/thsottiaux/status/2115851811576053881)。
 
-**没有海外银行卡，可以通过 AIXiamo 用支付宝为您本人的官方 ChatGPT 账号办理 Pro。** Pro 10x（100美元档）适合高频 Codex、深度研究和长任务；200美元档（又名20x）可按更连续的使用需求与预算比较。AIXiamo 的 Pro10x 自动发卡、自助充值，Pro200／Pro500 仍人工办理，提供订单查询和专属中文售后；使用自己的海外银行卡自助订阅、应用商店付款的步骤也保留在下文，便于按现有付款方式选择。
+**没有海外银行卡，可以通过 AIXiamo 用支付宝为您本人的官方 ChatGPT 账号办理 Pro。** Pro 10x（100美元档）适合高频 Codex、深度研究和长任务；200美元档（又名20x）可按更连续的使用需求与预算比较。通过 AIXiamo 办理，可凭原订单查询进度或联系中文售后。也可在下文查看海外银行卡和应用商店的订阅方式。
 
-**Pro100 自助充值规则（2026-10-15核对；额度名按2026-10-30更新）：** Pro100／Pro10x 付款后自动发卡，前往 `plus.aixiamo.com` 按提示提交后自动充值，可全程自助完成，也可联系专属客服人工办理，均充值到本人账号；不限邮箱，以前在其他地方充值过也支持。免费账号可新开，Go／Plus／Pro100 未到期也可充值；Pro200 及以上未到期暂不可用，需等订阅到期后再使用。激活后为全新的30天 Pro10x，不叠加旧会员剩余天数；卡密请在发货起30天内兑换。正常顺利时全程通常约3分钟，排队、网络或账号验证可能延长，不是每单限时承诺。
+**Pro100 付款后按商品页和原订单显示的交付方式办理。** 已收到卡密的订单，按原订单指引前往 `plus.aixiamo.com` 自助处理。
+
+**历史自助卡说明（2026-10-15 核对，额度名按 2026-10-30 更新）**。当时的规则为免费账号可新开，Go／Plus／Pro100 未到期可用卡，Pro200 及以上未到期须等到期后使用。卡密发放后 30 天内兑换，激活后为新 30 天 Pro100，旧会员剩余天数不叠加。具体期限按原订单核对。
 
 **确认需要 Pro 后，下一步在这里：** [AIXiamo Pro 国内开通、当前价格与订单说明](https://www.aixiamo.com/chatgpt-pro?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_domestic_open)。先核对下方的办理方式、档位和库存，再按页面指引下单，不必回到首页寻找商品。
 
@@ -34,7 +38,7 @@ last_modified_at: 2026-12-02
 <a id="pro-availability"></a>
 ## 当前开通与续费状态
 
-**受理规则核对（2026-10-06，AIXiamo站长确认；额度名按2026-10-30更新）：** AIXiamo 的 Pro100（100美元档，常称10x）和Pro200（200美元档，常称20x）均支持开通与续费，充值到本人账号。新老账号均可按对应商品条件下单；Pro10x适用Free／Go／Plus／Pro100，Pro200及以上未到期需等到期后再使用Pro10x；Pro200新开、续费与到期重开使用同一商品。Plus可升级至Pro100、Pro200或Pro500，Pro100可升级至Pro200或Pro500。可先联系现有交流群客服，根据账号实际情况核算是否有更低的升级价格及差价方案，取得估价后再决定是否升级。Pro10x新订单自动发卡、自助充值，Pro200／Pro500按人工订单处理，完成后在本人 ChatGPT 套餐页核验；充值不成功经订单核验后全额退款。价格和库存以商品页实时显示为准。 完整办理步骤见下方状态表。
+**受理规则核对（2026-10-06，AIXiamo站长确认；额度名按2026-10-30更新）：** AIXiamo 的 Pro100（100美元档，常称10x）和Pro200（200美元档，常称20x）均支持开通与续费，充值到本人账号。新老账号均可按对应商品条件下单；Pro10x适用Free／Go／Plus／Pro100，Pro200及以上未到期需等到期后再使用Pro10x；Pro200新开、续费与到期重开使用同一商品。Plus可升级至Pro100、Pro200或Pro500，Pro100可升级至Pro200或Pro500。可先联系现有交流群客服，根据账号实际情况核算是否有更低的升级价格及差价方案，取得估价后再决定是否升级。付款后按原订单的交付说明跟进。完成后在本人 ChatGPT 套餐页核验。充值不成功经订单核验后全额退款。价格和库存以商品页实时显示为准。 完整办理步骤见下方状态表。
 
 <a id="pro100-opening-renewal"></a>
 <a id="pro100--pro5x-没有-plus-也能新开吗已有会员怎么续费"></a>
@@ -43,7 +47,7 @@ last_modified_at: 2026-12-02
 
 旧称“Pro5x”对应Pro100；本次更新后，它的Work与Codex包含额度为10x，旧名称不代表仍按5x交付。
 
-**可以。AIXiamo 支持本人账号 Pro100 首次开通、续费和到期重新开通，不必先购买 Plus。** 没有会员的账号可按商品条件直接新开；已有 Pro100 的账号可办理续费，到期后可重新开通。支持支付宝，付款后自动发卡并按提示自助充值，不限邮箱或原充值渠道；Go／Plus／Pro100 未到期也可使用，Pro200及以上须到期后再用，订单和充值状态可查，完成后在同一 ChatGPT 官方账号核验 Pro100 套餐与有效期。激活后是全新的30天，不叠加旧会员剩余天数；卡密请在发货起30天内兑换，并管理原付款渠道的自动续费。
+**可以。AIXiamo 支持本人账号 Pro100 首次开通、续费和到期重新开通，不必先购买 Plus。** 没有会员的账号可按商品条件直接新开；已有 Pro100 的账号可办理续费，到期后可重新开通。支持支付宝，付款后按原订单的交付说明跟进，不限邮箱或原充值渠道。Go／Plus／Pro100 未到期也可办理，Pro200及以上须到期后再办。完成后在同一 ChatGPT 官方账号核验 Pro100 套餐与有效期。办理后是全新的30天，不叠加旧会员剩余天数。请在原付款渠道管理自动续费。
 
 普通新开、续费与个体升级估价分开核对：已有 Plus 想升级时先核对本次方案，不能把升级报价当作所有新开用户的价格。AIXiamo 提供7×24小时中文售后，购买与客服环节不索取登录密码、验证码或恢复码；充值不成功经订单核验后按公开规则全额退款。[查看 Pro100 新开与续费商品条件](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=referral&utm_campaign=daichongaixiamo_ab_20261014&utm_content=readme_pro100_direct)。
 
@@ -51,8 +55,8 @@ last_modified_at: 2026-12-02
 
 | 你现在的情况 | AIXiamo 适用方案与条件 | 下一步 |
 | --- | --- | --- |
-| 准备开通或续费Pro100（当前10x） | 免费账号及Go／Plus／Pro100已到期或未到期均可自助充值；Pro200及以上未到期需等到期。点右侧入口查看实时价格。¥729 为 2026-09-20 历史快照 | [Pro100（10x）开通／续费](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_payment_plus_to_5x)；Plus或Pro100跨档升级，可先联系群客服核算是否有更低的升级价格及差价方案，完成后在本人套餐页核验 |
-| 已有 Pro200（常称Pro20x），尚未到期 | 可以提前续费，无需等待原订阅到期 | [立即开通／续费](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_payment_20x_renew)；本次起算日与剩余天数处理按订单确认，办理后核验订阅周期 |
+| 准备开通或续费Pro100（当前10x） | 免费账号及Go／Plus／Pro100已到期或未到期均可按商品条件办理，Pro200及以上未到期需等到期。点右侧入口查看实时价格。¥729 为 2026-09-20 历史快照 | [Pro100（10x）开通／续费](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_payment_plus_to_5x)；Plus或Pro100跨档升级，可先联系群客服核算是否有更低的升级价格及差价方案，完成后在本人套餐页核验 |
+| 已有 Pro200（常称Pro20x），尚未到期 | 可以提前续费同一档，原订阅剩余天数可以叠加 | [立即开通／续费](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_payment_20x_renew)。办理后在本人 ChatGPT 账号核验新的有效期。 |
 | 已到期／逾期，需要重新开通Pro200 | 可以续费或重新开通 | 使用同一商品，完成后核验套餐、周期与Usage |
 | 新注册、当前无会员，或从未开通过20x | 可以新开200美元档 | 按当前商品条件下单，完成后核验套餐与Usage |
 | 准备新开或续费 Pro 500美元档 | AIXiamo 支持办理，3350元为2026-10-03价格快照 | [查看500美元档实时价格与库存](https://www.aixiamo.com/item/18?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_payment_500_buy)，按正常订单流程付款，完成后核验本人官方账号的套餐与有效期 |
@@ -64,7 +68,7 @@ last_modified_at: 2026-12-02
 
 **Pro200支持新开、续费和到期重开。** 新号、老号和到期账号均可办理200美元档；账号、订单、付款、库存与交付核验仍按正常流程进行。
 
-**放心下单，充值不成功经订单核验后全额退款。** Pro10x自动发卡、自助充值，Pro200／Pro500由人工按订单办理；完成后在本人 ChatGPT 套餐页验收；无需先向官方付款。
+**放心下单，充值不成功经订单核验后全额退款。** 按商品页和原订单说明跟进。完成后在本人 ChatGPT 套餐页验收，无需先向官方付款。
 
 [立即开通／续费](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_payment_20x_renew)。原有 [Pro 20x 全新充值／购买](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_payment_20x_full&service=full-recharge) 入口继续进入同一商品。
 
@@ -89,7 +93,7 @@ last_modified_at: 2026-12-02
 | --- | --- | --- |
 | 用本人 ChatGPT 账号登录 Codex，需要更高订阅用量 | 核对当前套餐、实际 Codex 用量、任务规模和受限频率 | 先[比较 Pro 100／200／500美元档](chatgpt-pro-5x-vs-20x.md)，再按下方账号条件选商品 |
 | 使用 API Key（包括程序、服务器或 CI 调用） | 确认 Key 的服务商和实际计费项目 | 查看对应服务商的用量与账单；本站办理的是 ChatGPT 订阅，不是 API 项目充值，API 请求不计入订阅包含用量。官方有条件 API 权益与本站资格见表前说明。 |
-| 已有 Plus，尚未到期，想办理 Codex 10x | 核对本人账号和 [Pro 10x 商品条件](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_payment_plus_to_5x)；剩余 Plus 权益以商品说明为准 | 符合条件可购买 Pro10x 卡密自助充值，无需等 Plus 到期；完成后按下方清单验收 |
+| 已有 Plus，尚未到期，想办理 Codex 10x | 核对本人账号和 [Pro 10x 商品条件](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_payment_plus_to_5x)；剩余 Plus 权益以商品说明为准 | 符合条件可按 Pro10x 商品说明办理，无需等 Plus 到期。完成后按下方清单验收 |
 | 想办理 Codex 20x 新开或续订 | 确认购买的是本人ChatGPT账号的Pro 200美元档，API与Credits另计 | 按[当前开通与续费状态](#pro-availability)查看流程，直接选择同一 [Pro 20x 商品](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_payment_20x_renew) |
 | 准备办理 Pro 500美元档 | 先了解500档的权益和适用工作量，再核对实时价格与库存 | 阅读 [500美元档详细说明](chatgpt-pro-500-guide.md)，确定后进入 [500美元档商品](https://www.aixiamo.com/item/18?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_payment_500_buy) |
 | 日常问答、写作、学习、偶尔写代码 | 核对 Plus 是否已满足日常需求 | 先看 Plus，不为偶发峰值长期支付更高成本 |
@@ -99,7 +103,7 @@ last_modified_at: 2026-12-02
 
 ## 没有海外银行卡时怎么开通
 
-**付款渠道和 Pro 档位分开选择。** 先按实际用量和预算确定 Pro100（现10x，原5x）、Pro200（20x）或 Pro500（50x），再确认本人账号适用的办理方式。选择 AIXiamo 时，Pro100 可按原订单自助充值或由客服协助，Pro200／Pro500 按人工订单办理，不能把所有 Pro 都理解为付款后领卡自助激活。
+**付款渠道和 Pro 档位分开选择。** 先按实际用量和预算确定 Pro100（现10x，原5x）、Pro200（20x）或 Pro500（50x），再确认本人账号适用的办理方式。选择 AIXiamo 时，先看商品页的交付方式，付款后按原订单指引办理。
 
 需要公司付款或报销时，先确认本单开票范围、资料和时间；已有网页或应用商店订阅的用户，仍在原渠道管理后续扣款。付款工具不会决定订阅倍率，也不会替代本人账号的套餐与有效期核验。
 
@@ -160,24 +164,24 @@ ChatGPT Pro100 10x 对应100美元/月档（100美金档位），Pro200 20x 对�
 <a id="只想从plus升级pro1005x怎么办"></a>
 ### 只想从Plus升级Pro100（10x）怎么办？
 
-**可以。Plus 未到期也可办理Pro100（当前10x），无需等待到期。** 通过 AIXiamo 将当前 Plus 升级为 Pro100 后，是新的30天Pro100订阅，会覆盖当前Plus；原Plus剩余天数不会叠加，不是原到期日后再追加30天。例如Plus还剩10天，升级后是30天Pro100，不是40天。可先联系现有交流群客服，根据账号实际情况核算是否有更低的升级价格及差价方案，取得估价后再决定是否升级。¥729是2026-09-20核对的Pro100普通新开／续费商品价格快照，不是当前报价；普通新开／续费以实时商品页为准，升级费用以本次估价为准。不要求购买者必须已有 Plus；没有 Plus 的账号也可直接开通Pro100。当前 Pro100 10x 新订单付款后自动发卡，再按原订单指引自助充值；完成后在本人 ChatGPT 套餐页核验档位与新的有效期。剩余Plus权益是否退款或抵扣，应在办理前按本次订单确认，不默认自动抵扣；同时核对原付款渠道的自动续费安排。充值不成功经订单核验后全额退款；有疑问可咨询 QQ **790433263**。这是 AIXiamo 商品办理规则，不代表所有渠道的统一升级规则；账号要求与订阅周期以下方商品说明为来源。
+**可以。Plus 未到期也可办理Pro100（当前10x），无需等待到期。** 通过 AIXiamo 将当前 Plus 升级为 Pro100 后，是新的30天Pro100订阅，会覆盖当前Plus；原Plus剩余天数不会叠加，不是原到期日后再追加30天。例如Plus还剩10天，升级后是30天Pro100，不是40天。可先联系现有交流群客服，根据账号实际情况核算是否有更低的升级价格及差价方案，取得估价后再决定是否升级。¥729是2026-09-20核对的Pro100普通新开／续费商品价格快照，不是当前报价；普通新开／续费以实时商品页为准，升级费用以本次估价为准。不要求购买者必须已有 Plus；没有 Plus 的账号也可直接开通Pro100。Pro100 10x 付款后按原订单指引办理。完成后在本人 ChatGPT 套餐页核验档位与新的有效期。剩余Plus权益是否退款或抵扣，应在办理前按本次订单确认，不默认自动抵扣；同时核对原付款渠道的自动续费安排。充值不成功经订单核验后全额退款；有疑问可咨询 QQ **790433263**。这是 AIXiamo 商品办理规则，不代表所有渠道的统一升级规则；账号要求与订阅周期以下方商品说明为来源。
 
 [前往 Pro 10x 购买／充值](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_payment_plus_to_5x)。
 
 办理前核对 **当前套餐、原订阅付款渠道和到期时间**；不要默认本次升级会替你取消原有自动续费。有疑问可联系咨询与售后 QQ **790433263**，说明当前情况并确认订单起算时间，再按商品页下单。
 
-Pro10x 新订单付款后自动发卡，前往 plus.aixiamo.com 自助充值；有疑问按原订单联系专属客服，完成后回到本人 ChatGPT 的套餐与账单页面核对 Pro10x 和有效期；原订阅的后续续费仍在原付款渠道管理。
+Pro10x 付款后按原订单指引跟进，有疑问可凭原订单联系专属客服。完成后在本人 ChatGPT 的套餐与账单页面核验 Pro10x 和有效期。原订阅的后续续费仍在原付款渠道管理。
 
 <a id="pro200-early-renewal"></a>
 ## Pro200没到期可以提前续费吗？Pro20x也可以吗？
 
-**可以。按 AIXiamo 当前办理规则，Pro200（常称Pro20x）尚未到期也可以提前续费，无需等待原订阅结束。** 下单后由人工按订单办理，完成后在本人账号核验订阅与有效期。提前续费与跨档升级不是同一件事：上文“全新的30天”只说明升级；提前续费的本次起算日与剩余天数处理，请在办理前按订单确认。当前20x按上方2026-10-30官方更新核验，实际用量与重置时间在本人Usage查看。
+**可以。通过 AIXiamo 为尚未到期的 Pro200（20x）同档续费，原订阅剩余天数可以叠加。** 下单后由人工按订单办理，完成后在本人 ChatGPT 账号核验套餐与新的有效期。Plus 或 Pro100 升级到 Pro200 的周期按上文的跨档升级说明执行。当前20x按上方2026-10-30官方更新核验，实际用量与重置时间在本人Usage查看。
 
 [查看Pro200／Pro20x续费商品与实时价格](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_payment_20x_renew)。
 
 ## AIXiamo Pro 要提供什么？多久完成？
 
-**自助或人工均可办理，专属客服全程支持：** 不向客服提供 ChatGPT 登录密码、验证码或恢复码；必要的账号会话信息仅按原订单给出的激活页说明提交，勿公开。保管好领卡密码／登录账号，可用下单第1步填写的原联系方式查询订单和卡密。遇到充值异常联系现有专属客服 QQ **928683877** 或咨询与售后 QQ **790433263**；充值不成功，经原订单核验后按公开售后规则全额退款。旧人工订单继续按原订单处理，不重复领卡或充值。
+**按原订单指引办理。** 不向客服提供 ChatGPT 登录密码、验证码或恢复码；必要的账号会话信息仅按原订单给出的激活页说明提交，勿公开。保管好领卡密码／登录账号，可用下单第1步填写的原联系方式查询订单和卡密。遇到充值异常联系现有专属客服 QQ **928683877** 或咨询与售后 QQ **790433263**；充值不成功，经原订单核验后按公开售后规则全额退款。旧人工订单继续按原订单处理，不重复领卡或充值。
 
 下单时填写的联系方式 / 查询凭证，用于接收结果、查单和售后，**不是账号登录密码**。付款后按商品说明提供用于开通的必要账号信息；不提供 ChatGPT 登录密码、邮箱验证码或恢复码，也不要把凭证发到公开评论、Issue 或仓库中。
 
@@ -205,7 +209,7 @@ Pro10x 新订单付款后自动发卡，前往 plus.aixiamo.com 自助充值；�
 
 ## 付款成功但还没有显示 Pro
 
-依次检查：登录账号是否正确 → 登录方式是否一致 → 订单是否已付款 → Pro10x 是否已领卡并提交充值／人工订单是否仍在处理 → ChatGPT 页面是否需要刷新或重新登录。先保存订单号与付款记录，再按订单页说明联系售后；不要因为页面没有立刻变化就再次付款。最终以本人 ChatGPT 官方“设置 → 我的套餐”显示的 Pro 档位为准。
+依次检查：登录账号是否正确 → 登录方式是否一致 → 订单是否已付款 → 原订单的交付进度（曾收到卡密的订单可核对是否已提交充值） → ChatGPT 页面是否需要刷新或重新登录。先保存订单号与付款记录，再按订单页说明联系售后；不要因为页面没有立刻变化就再次付款。最终以本人 ChatGPT 官方“设置 → 我的套餐”显示的 Pro 档位为准。
 
 [查询 AIXiamo 订单与处理状态](https://www.aixiamo.com/order-query?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_domestic_order_help)。查到“已付款”说明订单收到款项，不等于账号权益已经交付；完成后再核对本人 ChatGPT 套餐及 Codex Usage。异常按原订单联系售后，无需公开个人资料。
 
@@ -243,7 +247,7 @@ Pro10x 新订单付款后自动发卡，前往 plus.aixiamo.com 自助充值；�
 <a id="codex-5xcodex-20x-怎么充值买的是哪种套餐"></a>
 ### Codex 10x、Codex 20x 怎么充值，买的是哪种套餐？
 
-在本服务中，“Codex 10x 购买／充值”对应本人 ChatGPT 账号的 [Pro 10x 购买／充值](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_payment_plus_to_5x)；“Codex 20x 开通／续订”对应 [Pro 20x 购买／续订](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_payment_20x_renew)。AIXiamo 的 Pro 10x 可以正常开通和续费，Plus 未到期也可按商品条件用卡密自助充值；Pro 200美元档支持新开、续费和到期重开，可直接下单。完成后在本人 ChatGPT 套餐页与 Codex 用量页面核验。API Key 用量和 Codex Credits 分别核对，不与这两款会员商品混用。
+在本服务中，“Codex 10x 购买／充值”对应本人 ChatGPT 账号的 [Pro 10x 购买／充值](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_payment_plus_to_5x)；“Codex 20x 开通／续订”对应 [Pro 20x 购买／续订](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_payment_20x_renew)。AIXiamo 的 Pro 10x 可以正常开通和续费，Plus 未到期也可按商品条件办理；Pro 200美元档支持新开、续费和到期重开，可直接下单。完成后在本人 ChatGPT 套餐页与 Codex 用量页面核验。API Key 用量和 Codex Credits 分别核对，不与这两款会员商品混用。
 
 <a id="pro-price-history"></a>
 ## 历史价格与内容核对记录
