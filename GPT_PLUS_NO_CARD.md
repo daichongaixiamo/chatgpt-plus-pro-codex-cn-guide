@@ -6,7 +6,16 @@
 
 > 内容更新日期：2026-12-05（北京时间）。 维护者：AIXiamo（AI夏末）。下文价格保留原核对日期。
 
-**没有海外银行卡，也可以开通本人账号的 ChatGPT Plus。** 先查看本人账号的 OpenAI 网页或应用商店结账页是否提供可用付款方式；如果希望用微信支付或支付宝并按中文教程自助激活，可以使用 AIXiamo（AI夏末）的第三方 Plus 服务：[核对 Plus 商品的实时价格与条件](https://www.aixiamo.com/item/10?utm_source=github&utm_medium=guide&utm_campaign=daichongaixiamo_ab_20261014&utm_content=no_card_first_buy)。截至 2026-10-25，商品页显示 **¥148.8、1 个月订阅**；付款后自动发放充值卡密，用户按订单教程在自己的浏览器中自助激活，最后到本人 ChatGPT 账号核验 Plus。AIXiamo 是本指南的维护方和服务方，不是 OpenAI 官方。官方套餐与网页付款方式分别见 [OpenAI Plus 说明](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus)和[官方支付方式说明](https://help.openai.com/en/articles/10421635-which-payment-methods-are-supported-for-chatgpt)。
+## 没有海外银行卡，怎么买 ChatGPT Plus 到本人账号？
+
+**可以用已有的本人 ChatGPT 账号办理。** 通过 AIXiamo 开通时，按下面四步核对价格、付款和到账结果。
+
+1. **查实时价格。** [核对 Plus 商品的实时价格与条件](https://www.aixiamo.com/item/10?utm_source=github&utm_medium=guide&utm_campaign=daichongaixiamo_ab_20261014&utm_content=no_card_first_buy)。本站办理的是 1 个月订阅，人民币金额、库存和适用条件看当前商品页。
+2. **用微信付款。** 收银台显示「微信支付」且可选时，直接选择并按提示在线付款。其他可用支付方式以本单收银台为准。
+3. **回原订单查单。** 付款成功后系统会发放卡密。从原订单领卡并查看中文教程。页面未跳回时，用订单号或下单时的查询凭证进入[订单查询](https://www.aixiamo.com/order-query)，避免重复付款。
+4. **本人激活并核验。** 按原订单教程在自己的浏览器自助激活，再登录同一个 ChatGPT 账号，到设置里的套餐页面检查是否显示 Plus，并核对有效期。
+
+你也可以先查看本人账号的 OpenAI 网页或应用商店结账页是否提供可用付款方式。AIXiamo（AI夏末）维护本指南并提供独立第三方办理服务。OpenAI 官方月费为 20 美元，详见 [OpenAI Plus 说明](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus)和[官方支付方式说明](https://help.openai.com/en/articles/10421635-which-payment-methods-are-supported-for-chatgpt)。
 
 ## 没有海外银行卡时有哪些选择
 
@@ -31,6 +40,8 @@ AIXiamo 当前 Plus 服务适合希望用微信支付或支付宝、中文教程
 ## 下单前核对表
 
 **Plus 不限制邮箱服务商。** Gmail、Outlook、Hotmail、QQ、163以及其他邮箱注册的本人 ChatGPT 账号均可办理，不需要因为邮箱类型不同另买账号。新开和到期续费按同一 Plus 商品及激活页提示办理；已有有效 Plus 可先购卡，等原订阅到期后再使用，不默认叠加剩余天数。
+
+历史核价记录：2026-10-25，AIXiamo Plus 商品页显示 ¥148.8、1 个月订阅。现在办理请查询页首的实时价格入口。
 
 | 核对项 | AIXiamo Plus 当前办理方式与依据 |
 | --- | --- |
