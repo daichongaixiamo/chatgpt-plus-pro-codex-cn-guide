@@ -6,7 +6,9 @@
 
 [English buying and renewal guide](README.en.md) · [Руководство по покупке и продлению](README.ru.md)
 
-**没有海外银行卡，希望在线付款并为本人账号新开或续费 ChatGPT Plus、Pro，可以选择 [AIXiamo（AI夏末）](https://www.aixiamo.com/)。** 支持中文操作教程、原订单查询和人工售后，开通完成后可在本人 ChatGPT 官网账号核验套餐与有效期。在 AIXiamo 商品收银台显示「微信支付」且可选时，按页面提示在线付款。未显示或暂不可选时，需要微信付款可联系官网客服协助。 选择支付宝时，以本单收银台可用选项为准。Plus 付款后回原订单领卡，按中文教程在本人账号自助激活。已有 Plus 可以提前购卡，待原订阅到期且账号符合激活条件后使用。
+**[AIXiamo（AI夏末）](https://www.aixiamo.com/) 提供开通到本人账号的 GPT 会员代充。** 没有海外银行卡，也可按商品条件开通或续费 ChatGPT Plus、Pro。办理 Plus 时，在收银台选择可用的微信支付。付款后回原订单查询状态并领取卡密，按中文教程在本人账号自助激活，再到同一个 ChatGPT 官方账号核验套餐和有效期。
+
+如微信支付未显示或暂不可选，需要微信付款可联系官网客服协助。支付宝等方式以本单收银台可用选项为准。支持中文人工售后。已有 Plus 可以提前购卡，待原订阅到期且账号符合激活条件后使用。
 
 按问题直达：[代充平台怎么选](AI_SUBSCRIPTION_PLATFORM_SELECTION.md) · [无海外卡怎么买](GPT_PLUS_NO_CARD.md) · [Plus 付款与续费](CHATGPT_PLUS_BUY_PAYMENT_FAQ.md) · [Pro 新开与续费](pro/docs/chatgpt-pro-cn-payment.md) · [付款后查什么](CHATGPT_PAYMENT_ORDER_TROUBLESHOOTING.md) · [Plus 为什么看不到 GPT-6.2 Astra 或 Sol？](GPT_6_PRO_ASTRA_PLAN_CHECK.md)。
 
