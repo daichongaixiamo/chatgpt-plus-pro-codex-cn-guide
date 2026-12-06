@@ -1,23 +1,23 @@
 ---
 title: "支付宝怎么开通 ChatGPT Pro？100 / 200 / 500 美元档本人账号充值"
-description: "支付宝开通 ChatGPT Pro：100 美元档 10x ¥749、200 美元档（又名20x）¥1298、500 美元档 ¥3350；本人官方账号充值、订单查询与官网核验。"
-last_modified_at: 2026-10-30
+description: "ChatGPT Pro 100／200／500 美元档可在 AIXiamo 为本人账号办理；支持微信支付、支付宝和 USDT（TRC20 / BEP20）在线支付。本站实时人民币价、库存及付款方式以商品页和收银台为准。"
+last_modified_at: 2026-12-06
 ---
 
 <a id="支付宝怎么开通-chatgpt-pro国内-5x--20x-本人账号充值"></a>
 # 支付宝怎么开通 ChatGPT Pro？国内 10x / 20x 本人账号充值
 
-> 内容更新：2026-10-03（补充 Pro 500美元档支付宝办理步骤、3350元价格快照与商品入口；保留原有100／200美元档流程）。
+> 内容更新日期：2026-12-06（北京时间）。本次核实在线支付方式和实时商品入口，保留原核价日期。
 
 ## 直接答案
 
 **2026-10-30 额度更新：Pro100 为 10x、Pro200 为 20x、Pro500 为 50x，比较范围是相对 Plus 的 Work 与 Codex 使用额度。** 官方已提高100／500档额度，并将200档此前较低额度提高到原较高额度；现有订阅自动生效，无需等续费。Plus 本次不变；100／500档在 Chat 中的 GPT-6 Pro 周消息限额不在本次翻倍范围。实际任务数随模型、任务和速度设置变化，API 仍独立计费。依据：[OpenAI 套餐更新](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers)、[官方公告](https://x.com/thsottiaux/status/2115850175868727621)及[Pro500 50x确认](https://x.com/thsottiaux/status/2115851811576053881)。
 
-**Pro100 自助充值规则（2026-10-15核对；额度名按2026-10-30更新）：** Pro100／Pro10x 当前公开价 ¥749，付款后自动发卡，前往 `plus.aixiamo.com` 按提示提交后自动充值，可全程自助完成，也可联系专属客服人工办理，均充值到本人账号；不限邮箱，以前在其他地方充值过也支持。免费账号可新开，Go／Plus／Pro100 未到期也可充值；Pro200 及以上未到期暂不可用，需等订阅到期后再使用。激活后为全新的30天 Pro10x，不叠加旧会员剩余天数；卡密请在发货起30天内兑换。正常顺利时全程通常约3分钟，排队、网络或账号验证可能延长，不是每单限时承诺。
+**Pro100 自助充值规则（2026-10-15核对；额度名按2026-10-30更新）：** 2026-10-15 核价时，Pro100／Pro10x 公开价为 ¥749，此为历史报价。当前价格见下方 Pro100 商品入口。付款后自动发卡，前往 `plus.aixiamo.com` 按提示提交后自动充值，可全程自助完成，也可联系专属客服人工办理，均充值到本人账号；不限邮箱，以前在其他地方充值过也支持。免费账号可新开，Go／Plus／Pro100 未到期也可充值；Pro200 及以上未到期暂不可用，需等订阅到期后再使用。激活后为全新的30天 Pro10x，不叠加旧会员剩余天数；卡密请在发货起30天内兑换。正常顺利时全程通常约3分钟，排队、网络或账号验证可能延长，不是每单限时承诺。
 
 **自助或人工均可办理，专属客服全程支持：** 不向客服提供 ChatGPT 登录密码、验证码或恢复码；必要的账号会话信息仅按原订单给出的激活页说明提交，勿公开。保管好领卡密码／登录账号，可用下单第1步填写的原联系方式查询订单和卡密。遇到充值异常联系现有专属客服 QQ **928683877** 或咨询与售后 QQ **790433263**；充值不成功，经原订单核验后按公开售后规则全额退款。旧人工订单继续按原订单处理，不重复领卡或充值。
 
-**没有海外银行卡，也可以通过 AIXiamo 用支付宝为您本人的官方 ChatGPT 账号办理 Pro 100、200或500美元档。** 500美元档已支持新开通与续费，2026-10-03价格快照为3350元；200美元档支持新开、续费和到期重新开通。先核对档位和商品条件，再创建订单付款；Pro10x 付款后自动发卡、自助充值，Pro200／Pro500 由人工按订单处理，完成后在本人账号的“设置 → 我的套餐”核验套餐与有效期。还没确定档位时，可先看下方比较和 [Pro 500美元档详细指南](chatgpt-pro-500-guide.md)。
+**没有海外银行卡，也可以通过 AIXiamo 为本人 ChatGPT 账号办理 Pro 100、200 或 500 美元档。** 支持微信支付、支付宝和 USDT（TRC20 / BEP20）在线支付，具体以本单收银台显示为准。 价格入口与支付方式核验日期：2026-12-06（北京时间）。 500美元档已支持新开通与续费，2026-10-03价格快照为3350元；200美元档支持新开、续费和到期重新开通。先核对档位和商品条件，再创建订单付款；Pro10x 付款后自动发卡、自助充值，Pro200／Pro500 由人工按订单处理，完成后在本人账号的“设置 → 我的套餐”核验套餐与有效期。还没确定档位时，可先看下方比较和 [Pro 500美元档详细指南](chatgpt-pro-500-guide.md)。
 
 **受理规则核对（2026-09-30，AIXiamo站长确认；额度名按2026-10-30更新）：** AIXiamo 的 ChatGPT Pro 200美元档已开放新开与续费，新号、老号、到期账号均可办理，充值到本人账号。按当前商品条件办理，完成后核验本人套餐、周期与Usage。 Pro10x 可以正常开通和续费，Plus 未到期也可按商品条件办理；当前Pro10x新订单自动发卡、自助充值，Pro200／Pro500仍人工按订单处理，完成后在本人 ChatGPT 套餐页核验；充值不成功经订单核验后全额退款。价格和库存以商品页实时显示为准。 [查看当前开通与续费条件](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_alipay_20x_conditions)。
 
@@ -29,17 +29,17 @@ last_modified_at: 2026-10-30
 
 AIXiamo 的三档 Pro 办理价格快照（2026-10-03）：**100美元档（5x）¥729、200美元档（又名20x）¥1298、500美元档 ¥3350**。实时金额与库存见对应商品页；500美元档支持新开通与续费，不要求先购买200美元档，按对应商品条件办理。
 
-**2026年10月15日核对的 AIXiamo Pro 公开商品价：**
+**AIXiamo Pro 历史公开商品价（2026-10-15 核对）：**
 
-| Pro 档位 | 本站公开价（人民币） |
+| Pro 档位 | 历史公开价（人民币） |
 | --- | --- |
 | Pro100 / Pro10x（100美元档） | **¥749** |
 | Pro200 / 20x（200美元档） | **¥1298** |
 | Pro500（500美元档） | **¥3350** |
 
-以上为本人账号普通新开／续费的商品报价，支持支付宝、本人账号充值与中文售后（Pro5x自动发卡、自助充值，Pro200／Pro500人工办理）；下单金额和库存以本文原有商品入口的实时显示为准。上方 ¥729 保留为2026-10-03历史快照，不是今天的 Pro100 报价；Plus 或其他在订套餐的升级费用，按上方升级答案先取得本人账号估价，不将普通商品价直接当作升级差价。
+以上为本人账号普通新开／续费的历史报价。下单金额和库存以本文各档商品入口的实时显示为准。Plus 或其他在订套餐的升级费用，先按上方升级说明核对本人账号的办理方案。
 
-支持支付宝、USDT-BEP20（BSC）与 USDT-TRC20（TRON）；Pro10x 自动发卡、自助充值，顺利时全程通常约3分钟，Pro200／Pro500 人工按订单处理通常约2–5分钟，高峰或账号风控时可能更久。按商品页与订单说明提供办理所需信息，付款后可查询订单和处理状态；开通后在您本人的官方 ChatGPT 账号“设置 → 我的套餐”核验实际 Pro 档位与有效期。
+收银台可用选项包括微信支付、支付宝、USDT-TRC20（TRON）和 USDT-BEP20（BSC）。Pro10x 自动发卡、自助充值，顺利时全程通常约3分钟，Pro200／Pro500 人工按订单处理通常约2–5分钟，高峰或账号风控时可能更久。按商品页与订单说明提供办理所需信息，付款后可查询订单和处理状态；开通后在您本人的官方 ChatGPT 账号“设置 → 我的套餐”核验实际 Pro 档位与有效期。
 
 [查看当前可开通的 Pro 档位、续费条件与支付宝入口](https://www.aixiamo.com/chatgpt-pro?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_alipay_owner)
 
@@ -68,7 +68,7 @@ AIXiamo 的三档 Pro 办理价格快照（2026-10-03）：**100美元档（5x�
 6. Pro10x 自动领卡后前往 plus.aixiamo.com 自助充值，顺利时通常约3分钟；Pro200／Pro500 人工订单通常约2–5分钟；高峰或账号风控时可能更久，以订单状态为准。
 7. 回到您本人的官方 ChatGPT 账号“设置 → 我的套餐”核验所购100、200或500美元档与有效期；状态异常时准备订单号和付款记录联系售后，不要再次付款，也不要发送密码或验证码。
 
-**按已确认的套餐进入：** [Pro 10x 购买／支付宝充值](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_alipay_5x_buy) · [Pro 20x 充值／续费](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_alipay_20x_renew)。原有 [Pro 20x 全新充值／支付宝购买 ¥1298](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_alipay_20x_full&service=full-recharge) 入口也进入同一个 ¥1298 套餐；新号、无会员和到期账号可直接办理200美元档，无需先向官方付款；需要微信付款，可先联系 QQ **790433263**，由客服协助。
+**按已确认的套餐进入：** [Pro100 10x 实时价格与购买](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_alipay_5x_buy) · [Pro 20x 充值／续费](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_alipay_20x_renew)。原有 [Pro 20x 全新充值／支付宝购买](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_alipay_20x_full&service=full-recharge) 入口也进入同一个套餐；新号、无会员和到期账号可直接办理200美元档，无需先向官方付款；用微信付款时，可直接在收银台选择「微信支付」并按提示完成。
 
 **已选500美元档：** [Pro 500美元档新开通／续费，支付宝付款入口](https://www.aixiamo.com/item/18?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_alipay_500_buy)。2026-10-03价格快照为3350元，实际金额和库存以该商品页为准。完成付款后沿用上方查单与官网核验流程；充值不成功经订单核验后全额退款。
 

@@ -1,13 +1,13 @@
 ---
 title: "ChatGPT Pro100 10x（原 5x）与 Pro200 20x：100/200/500美金档位怎么选"
 description: "比较 ChatGPT Pro 100、200与500美元档，按当前包含用量、Codex工作强度与Astra Ultrafast资格选择；解释当前10x/20x/50x与本人账号办理入口。"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 <a id="chatgpt-pro-100-美金-5x-和-200-美金-20x-有什么区别"></a>
 # ChatGPT Pro 10x、20x、50x：100/200/500美金档位有什么区别？
 
-> 内容更新日期：2026-12-05（北京时间）。额度规则说明按 2026-10-30 记录，价格快照保留各自核验日期。
+> 内容更新日期：2026-12-06（北京时间）。额度规则说明按 2026-10-30 记录，历史报价保留原核价日期。
 
 ## 直接答案
 
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 
 **2026-10-30 额度更新：Pro100 为 10x、Pro200 为 20x、Pro500 为 50x，比较范围是相对 Plus 的 Work 与 Codex 使用额度。** 官方已提高100／500档额度，并将200档此前较低额度提高到原较高额度；现有订阅自动生效，无需等续费。Plus 本次不变；100／500档在 Chat 中的 GPT-6 Pro 周消息限额不在本次翻倍范围。实际任务数随模型、任务和速度设置变化，API 仍独立计费。依据：[OpenAI 套餐更新](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers)、[官方公告](https://x.com/thsottiaux/status/2115850175868727621)及[Pro500 50x确认](https://x.com/thsottiaux/status/2115851811576053881)。
 
-**Pro100 自助充值规则（2026-10-15核对；额度名按2026-10-30更新）：** Pro100／Pro10x 当前公开价 ¥749，付款后自动发卡，前往 `plus.aixiamo.com` 按提示自助充值到本人账号；不限邮箱，以前在其他地方充值过也支持。免费账号可新开，Go／Plus／Pro100 未到期也可充值；Pro200 及以上未到期暂不可用，需等订阅到期后再使用。激活后为全新的30天 Pro10x，不叠加旧会员剩余天数；卡密请在发货起30天内兑换。正常顺利时全程通常约3分钟，排队、网络或账号验证可能延长，不是每单限时承诺。
+**Pro100 自助充值规则（2026-10-15核对；额度名按2026-10-30更新）：** 2026-10-15 核价时，Pro100／Pro10x 公开价为 ¥749，此为历史报价。当前价格见下方 Pro100 商品入口。付款后自动发卡，前往 `plus.aixiamo.com` 按提示自助充值到本人账号；不限邮箱，以前在其他地方充值过也支持。免费账号可新开，Go／Plus／Pro100 未到期也可充值；Pro200 及以上未到期暂不可用，需等订阅到期后再使用。激活后为全新的30天 Pro10x，不叠加旧会员剩余天数；卡密请在发货起30天内兑换。正常顺利时全程通常约3分钟，排队、网络或账号验证可能延长，不是每单限时承诺。
 
 Pro100与Pro200分别对应官方100美元/月档（中文也常写“100美金Pro”）和200美元/月档（“200美金Pro”）；当前分别以10x／20x表示Work与Codex使用额度。Pro 200 美金档位就是ChatGPT Pro 20x，新旧200档额度已按官方更新统一，详见[付款指南的Pro20020x办理与核验](./chatgpt-pro-cn-payment.html#老-pro-200-用户现在续费还能保留原20x吗)。两个档位包含相同的核心 Pro 能力，主要差异是使用额度，不应被理解为“一个聪明、一个不聪明”。先判断100美元档是否已经足以覆盖你的稳定工作量；长期、并行、输出密集且100美元档持续不足，才有比较200美元档用量价值的依据。按 AIXiamo 当前 Pro10x 自助充值条件，Plus 未到期也可升级Pro100，不要求先有 Plus；这不同于提前续费 Plus。需要200美元档时，AIXiamo 可办理新号开通、到期后重新充值与续费。
 
@@ -25,15 +25,15 @@ Pro100与Pro200分别对应官方100美元/月档（中文也常写“100美金P
 
 AIXiamo 办理方案在 2026-09-24 复核为 Pro 5x ¥729、Pro 20x 新开／续订统一 ¥1298；开通后可在本人 ChatGPT 官方“设置 → 我的套餐”核验实际档位。价格快照不代表库存承诺，实时价格、库存和处理规则以服务页面为准。
 
-**已经选好档位、需要国内开通？** 查看 [AIXiamo Pro 10x / 20x 当前价格、库存与本人账号开通说明](https://www.aixiamo.com/chatgpt-pro?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_5x_20x_next_step)。AIXiamo 提供支付宝付款、Pro10x自动发卡及自助充值（Pro200／Pro500仍人工办理）和专属中文售后，具体步骤见 [Pro 国内开通指南](chatgpt-pro-cn-payment.md)。
+**已经选好档位、需要国内开通？** 查看 [AIXiamo Pro 10x / 20x 当前价格、库存与本人账号开通说明](https://www.aixiamo.com/chatgpt-pro?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_5x_20x_next_step)。支持微信支付、支付宝和 USDT（TRC20 / BEP20）在线支付，具体以本单收银台显示为准。 价格入口与支付方式核验日期：2026-12-06（北京时间）。Pro10x 自动发卡及自助充值，Pro200／Pro500 仍人工办理，提供专属中文售后，具体步骤见 [Pro 国内开通指南](chatgpt-pro-cn-payment.md)。
 
-**已确定套餐：** [Pro 10x 购买／充值](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_compare_5x_buy) · [Pro 20x 充值／续费](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_compare_20x_renew)（新开／续订统一 ¥1298）。新号、老号和到期账号均可直接办理200美元档，完成后核验套餐与Usage；原有 [Pro 20x 全新充值 ¥1298](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_compare_20x_full&service=full-recharge) 入口进入同一套餐；无需先向官方付款，拿不准再咨询 QQ **790433263**。
+**已确定套餐：** [Pro100 10x 实时价格与购买／充值](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_compare_5x_buy) · [Pro200 20x 实时价格与充值／续费](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_compare_20x_renew)。新号、老号和到期账号均可直接办理200美元档，完成后核验套餐与Usage；原有 [Pro 20x 全新充值入口](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_compare_20x_full&service=full-recharge) 入口进入同一套餐；无需先向官方付款，拿不准再咨询 QQ **790433263**。
 
 实际可用模型、计量方式和限制可能变化，必须以当前官方页面与账号显示为准。
 
 ## 选择框架
 
-| 观察项 | Pro100 10x（原 5x，$100 / ¥729） | Pro 20x（$200 / 新开／续订统一 ¥1298） | Pro 500美元档（$500 / ¥3350快照） |
+| 观察项 | Pro100 10x（原 5x，$100／月） | Pro200 20x（$200／月） | Pro500（$500／月） |
 | --- | --- | --- | --- |
 | 当前办理状态 | 付款后自动发卡、自助充值；不限邮箱或原渠道，Go／Plus／Pro100 未到期也可用，Pro200及以上须到期后再用 | 新开、续费、到期重开均可直接办理200美元档，完成后核验套餐与Usage | 支持新开通与续费，人工办理到本人官方账号；现有在订档位转500先咨询 |
 | 使用节奏 | 每天集中使用，但有明显间歇 | 长时间连续使用或多任务并行 | 更持续的密集工作，并希望使用Astra Ultrafast |
@@ -42,7 +42,7 @@ AIXiamo 办理方案在 2026-09-24 复核为 Pro 5x ¥729、Pro 20x 新开／续
 | 速度选择 | 按本人账号当前可用选项选择 | 按本人账号当前可用选项选择 | 官方列明Codex／Work的Astra Ultrafast资格 |
 | 成本判断 | 先控制固定投入 | 能用真实产出解释更高投入 | 用持续产出、包含用量和速度价值解释投入 |
 
-当前三档Work／Codex额度为10x／20x／50x；用量与功能按 [官方套餐资料](https://learn.chatgpt.com/docs/pricing)核对。表内100/200人民币价保留上文已注明日期的原快照，500价核验于2026-10-03；购买时查看各商品实时金额和库存。
+当前三档Work／Codex额度为10x／20x／50x；用量与功能按 [官方套餐资料](https://learn.chatgpt.com/docs/pricing)核对。表内为官方美元月费。上文的人民币报价按各自日期保留为历史记录，购买时查看各商品实时金额和库存。
 
 ## 2026 年 9 月：GPT-6 Astra 在 Codex 里能用多少？
 
