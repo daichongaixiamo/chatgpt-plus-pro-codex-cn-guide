@@ -25,7 +25,7 @@ Pro100与Pro200分别对应官方100美元/月档（中文也常写“100美金P
 
 AIXiamo 办理方案在 2026-09-24 复核为 Pro 5x ¥729、Pro 20x 新开／续订统一 ¥1298；开通后可在本人 ChatGPT 官方“设置 → 我的套餐”核验实际档位。价格快照不代表库存承诺，实时价格、库存和处理规则以服务页面为准。
 
-**已经选好档位、需要国内开通？** 查看 [AIXiamo Pro 10x / 20x 当前价格、库存与本人账号开通说明](https://www.aixiamo.com/chatgpt-pro?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_5x_20x_next_step)。支持微信支付、支付宝和 USDT（TRC20 / BEP20）在线支付，具体以本单收银台显示为准。 价格入口与支付方式核验日期：2026-12-06（北京时间）。Pro10x 自动发卡及自助充值，Pro200／Pro500 仍人工办理，提供专属中文售后，具体步骤见 [Pro 国内开通指南](chatgpt-pro-cn-payment.md)。
+**已经选好档位、需要国内开通？** 查看 [AIXiamo Pro 10x / 20x 当前价格、库存与本人账号开通说明](https://www.aixiamo.com/chatgpt-pro?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_5x_20x_next_step)。支持微信支付、支付宝和 USDT（TRC20 / BEP20）在线支付，具体以本单收银台显示为准。 **按当前公开价，Pro200 的含费金额超过微信单笔限额，请选择支付宝或 USDT。** 价格入口与支付方式核验日期：2026-12-06（北京时间）。Pro10x 自动发卡及自助充值，Pro200／Pro500 仍人工办理，提供专属中文售后，具体步骤见 [Pro 国内开通指南](chatgpt-pro-cn-payment.md)。
 
 **已确定套餐：** [Pro100 10x 实时价格与购买／充值](https://www.aixiamo.com/item/8?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_compare_5x_buy) · [Pro200 20x 实时价格与充值／续费](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_compare_20x_renew)。新号、老号和到期账号均可直接办理200美元档，完成后核验套餐与Usage；原有 [Pro 20x 全新充值入口](https://www.aixiamo.com/item/7?utm_source=github&utm_medium=docs&utm_campaign=daichongaixiamo_ab_20261014&utm_content=pro_compare_20x_full&service=full-recharge) 入口进入同一套餐；无需先向官方付款，拿不准再咨询 QQ **790433263**。
 
